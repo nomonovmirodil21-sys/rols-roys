@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROLLS-ROYCE — The Art of Luxury | Portfolio loyiha</title>
+  <meta name="description" content="Rolls-Royce avtomobillari haqida mustaqil portfolio sayt: Phantom, Ghost, Cullinan, Spectre va boshqalar.">
+  <meta name="theme-color" content="#060606">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23060606'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%23c9a24b' font-family='serif'%3ERR%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="brand" aria-label="ROLLS-ROYCE — bosh sahifa">
+        <span class="brand-mark">RR</span>
+        <span class="brand-name">ROLLS-ROYCE</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Asosiy navigatsiya">
+        <a href="#home" class="nav-link" data-section="home">Home</a>
+        <a href="#models" class="nav-link" data-section="models">Models</a>
+        <a href="#about" class="nav-link" data-section="about">About Us</a>
+        <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+        <a href="#features" class="nav-link" data-section="features">Features</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        <button type="button" class="nav-link nav-mobile-only" data-action="open-register">Register</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-action="open-search" aria-label="Qidirish">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <div class="user-area" id="userArea" hidden></div>
+        <button type="button" class="btn btn-outline btn-sm nav-register" id="registerBtn" data-action="open-register">Register</button>
+        <button type="button" class="menu-btn" data-action="open-menu" aria-label="Menyuni ochish" aria-controls="sidePanel">
+          <i class="fa-solid fa-bars-staggered"></i><span>Menu</span>
+        </button>
+        <button type="button" class="hamburger" id="hamburger" aria-label="Navigatsiyani ochish" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= SIDE MENU ================= -->
+  <div class="scrim" id="scrim" data-action="close-menu"></div>
+  <aside class="side-panel" id="sidePanel" aria-hidden="true" aria-label="Yon menyu">
+    <div class="side-head">
+      <span class="brand-name">ROLLS-ROYCE</span>
+      <button type="button" class="icon-btn" data-action="close-menu" aria-label="Menyuni yopish"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="side-nav">
+      <a class="side-link" href="#home">Home</a>
+      <a class="side-link" href="#models">All Models</a>
+      <button type="button" class="side-link" data-action="open-detail" data-car="phantom">Phantom</button>
+      <button type="button" class="side-link" data-action="open-detail" data-car="ghost">Ghost</button>
+      <button type="button" class="side-link" data-action="open-detail" data-car="cullinan">Cullinan</button>
+      <button type="button" class="side-link" data-action="open-detail" data-car="spectre">Spectre</button>
+      <a class="side-link" href="#about">About</a>
+      <a class="side-link" href="#gallery">Gallery</a>
+      <a class="side-link" href="#contact">Contact</a>
+    </nav>
+    <div class="side-foot">
+      <button type="button" class="btn btn-gold" data-action="open-register">Register</button>
+      <button type="button" class="btn btn-outline" data-action="open-login">Login</button>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <img id="heroImg" alt="Rolls-Royce Phantom — hashamatli sedan" fetchpriority="high" decoding="async">
+        <div class="hero-shade"></div>
+      </div>
+      <div class="hero-content">
+        <h1 class="hero-title" aria-label="The Art of Luxury">
+          <span class="hero-line" aria-hidden="true">THE ART</span>
+          <span class="hero-line" aria-hidden="true">OF LUXURY</span>
+        </h1>
+        <p class="hero-sub">Excellence is a journey, not a destination.</p>
+        <div class="hero-cta">
+          <a href="#models" class="btn btn-gold">Explore Models</a>
+          <a href="#about" class="btn btn-outline">Discover More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MODELS ================= -->
+    <section class="section" id="models">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>The Collection</h2>
+          <p>Oltita ikonik model — har biri qo‘lda yig‘ilgan, har biri alohida xarakterga ega.</p>
+        </header>
+        <div class="car-grid" id="carGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <h2>About Us</h2>
+          <p class="lead">1904-yilda Manchester’dagi uchrashuv ikki odamni — Charles Rolls va Henry Royce’ni — birlashtirdi. Ularning maqsadi oddiy edi: dunyodagi eng yaxshi avtomobilni yaratish.</p>
+          <p>Bugun Rolls-Royce Goodwood (Angliya) zavodida har bir avtomobilni mijoz uchun alohida quradi. Kuzov, teri, yog‘och va tikuvlar — bularning ko‘pi usta qo‘llarda tayyorlanadi. Shu sababli ikkita bir xil Rolls-Royce uchramaydi.</p>
+          <ul class="pillars">
+            <li><i class="fa-solid fa-landmark"></i><div><h3>Tarix</h3><p>1906-yilda Rolls-Royce Limited tashkil topdi; Silver Ghost “dunyodagi eng yaxshi avtomobil” degan nomga erishdi.</p></div></li>
+            <li><i class="fa-solid fa-pen-ruler"></i><div><h3>Dizayn</h3><p>Tik panjara, Spirit of Ecstasy va ‘Pantheon’ shakllari har avlodda qayta talqin qilinadi.</p></div></li>
+            <li><i class="fa-solid fa-hands"></i><div><h3>Qo‘l mehnati</h3><p>Teri o‘rash, yog‘och qoplash va qo‘lda chizilgan koachline (yon chiziq) — usta ishi.</p></div></li>
+            <li><i class="fa-solid fa-gem"></i><div><h3>Hashamat</h3><p>Bespoke xizmati mijozning xohishiga ko‘ra rang, material va bezakni noldan yaratadi.</p></div></li>
+            <li><i class="fa-solid fa-bolt"></i><div><h3>Innovatsiya</h3><p>Planar osma, Starlight shift va 2023-yilda birinchi elektr model — Spectre.</p></div></li>
+          </ul>
+        </div>
+
+        <ol class="timeline reveal" aria-label="Rolls-Royce tarixi">
+          <li><time>1904</time><p>Charles Rolls va Henry Royce Manchester’da uchrashadi.</p></li>
+          <li><time>1906</time><p>Rolls-Royce Limited tashkil topadi, Silver Ghost taqdim etiladi.</p></li>
+          <li><time>1925</time><p>Birinchi Phantom ishlab chiqarila boshlaydi.</p></li>
+          <li><time>2003</time><p>Goodwood zavodi ochiladi, Phantom VII chiqadi.</p></li>
+          <li><time>2017</time><p>Phantom VIII — yangi alyuminiy platformada.</p></li>
+          <li><time>2018</time><p>Cullinan — brendning birinchi SUV modeli.</p></li>
+          <li><time>2023</time><p>Spectre — birinchi to‘liq elektr Rolls-Royce.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Features</h2>
+          <p>Rolls-Royce’ni boshqalardan ajratib turadigan olti tamoyil.</p>
+        </header>
+        <div class="feature-grid">
+          <article class="feature reveal"><i class="fa-solid fa-feather-pointed"></i><h3>Magic Carpet Ride</h3><p>Planar osma va yo‘lni oldindan ko‘ruvchi tizimlar notekislikni salonga o‘tkazmaydi.</p></article>
+          <article class="feature reveal"><i class="fa-solid fa-star"></i><h3>Starlight Headliner</h3><p>Shiftga qo‘lda joylashtirilgan optik tolalar tungi osmonni hosil qiladi.</p></article>
+          <article class="feature reveal"><i class="fa-solid fa-volume-xmark"></i><h3>Sokin salon</h3><p>Qalin izolyatsiya va maxsus oynalar shovqinni minimumga tushiradi.</p></article>
+          <article class="feature reveal"><i class="fa-solid fa-palette"></i><h3>Bespoke</h3><p>Rang, teri, yog‘och va tikuv — barchasi mijozning tanloviga ko‘ra tayyorlanadi.</p></article>
+          <article class="feature reveal"><i class="fa-solid fa-hand-sparkles"></i><h3>Spirit of Ecstasy</h3><p>1911-yildan beri brendning ramzi bo‘lgan haykalcha — ishqalanmasdan yashirinadi.</p></article>
+          <article class="feature reveal"><i class="fa-solid fa-leaf"></i><h3>Elektr davri</h3><p>Spectre bilan Rolls-Royce 2030-yilgacha to‘liq elektr modelga o‘tishni boshladi.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2>Gallery</h2>
+          <p>Rasmni bosing — katta ko‘rinishda ochiladi. Strelkalar yoki klaviatura bilan almashtiring.</p>
+        </header>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <h2>Contact</h2>
+          <p class="lead">Savol, taklif yoki hamkorlik bormi? Xabar qoldiring — sayt muallifi javob beradi.</p>
+          <a class="contact-card" href="https://t.me/F_1_07" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-telegram"></i>
+            <span><strong>Telegram</strong><small>@F_1_07</small></span>
+          </a>
+          <p class="note">Xabaringiz faqat shu brauzerda (LocalStorage) saqlanadi — demo loyiha.</p>
+        </div>
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="field"><label for="cName">Ismingiz</label><input id="cName" name="name" type="text" autocomplete="name"><small class="field-error"></small></div>
+          <div class="field"><label for="cEmail">Email</label><input id="cEmail" name="email" type="email" autocomplete="email"><small class="field-error"></small></div>
+          <div class="field"><label for="cMsg">Xabar</label><textarea id="cMsg" name="message" rows="5"></textarea><small class="field-error"></small></div>
+          <button type="submit" class="btn btn-gold">Xabarni yuborish</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand-name footer-brand">ROLLS-ROYCE</p>
+        <p class="creator"><strong>WEBSITE CREATOR: NUMONOV MIRODIL</strong></p>
+        <p>Professional saytlar kerakmi? Biz bilan bog‘laning!</p>
+        <a class="btn btn-gold btn-sm" href="https://t.me/F_1_07" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram"></i> Telegram</a>
+      </div>
+      <nav class="footer-nav" aria-label="Pastki navigatsiya">
+        <a href="#home">Home</a>
+        <a href="#models">Models</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container footer-legal">
+      <p>&copy; <span id="year">2026</span> ROLLS-ROYCE portfolio — NUMONOV MIRODIL. Barcha huquqlar himoyalangan.</p>
+      <p>Bu mustaqil portfolio loyiha; Rolls-Royce Motor Cars bilan rasmiy aloqasi yo‘q. Brend nomlari o‘z egalariga tegishli. Rasmlar Wikimedia Commons / Wikipedia’dan (CC litsenziyalari asosida).</p>
+    </div>
+  </footer>
+
+  <!-- ================= AUTH MODAL ================= -->
+  <div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card auth-card">
+      <button type="button" class="modal-x" data-close aria-label="Yopish">&times;</button>
+      <h2 id="authTitle">Register</h2>
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab is-active" role="tab" data-tab="register" aria-selected="true">Register</button>
+        <button type="button" class="tab" role="tab" data-tab="login" aria-selected="false">Login</button>
+      </div>
+
+      <form id="registerForm" class="form" novalidate>
+        <div class="two-col">
+          <div class="field"><label for="rFirst">Ism</label><input id="rFirst" name="first" type="text" autocomplete="given-name"><small class="field-error"></small></div>
+          <div class="field"><label for="rLast">Familiya</label><input id="rLast" name="last" type="text" autocomplete="family-name"><small class="field-error"></small></div>
+        </div>
+        <div class="field"><label for="rEmail">Email</label><input id="rEmail" name="email" type="email" autocomplete="email"><small class="field-error"></small></div>
+        <div class="field"><label for="rPhone">Telefon raqami</label><input id="rPhone" name="phone" type="tel" placeholder="+998 90 123 45 67" autocomplete="tel"><small class="field-error"></small></div>
+        <div class="field"><label for="rPass">Parol</label>
+          <div class="pass-wrap"><input id="rPass" name="password" type="password" autocomplete="new-password"><button type="button" class="pass-toggle" data-toggle-pass aria-label="Parolni ko‘rsatish"><i class="fa-regular fa-eye"></i></button></div>
+          <small class="hint">Kamida 8 ta belgi: harf va raqam.</small><small class="field-error"></small>
+        </div>
+        <button type="submit" class="btn btn-gold btn-block">Register</button>
+        <p class="switch-note">Akkauntingiz bormi? <button type="button" class="link-btn" data-tab="login">Login</button></p>
+      </form>
+
+      <form id="loginForm" class="form" novalidate hidden>
+        <div class="field"><label for="lEmail">Email</label><input id="lEmail" name="email" type="email" autocomplete="email"><small class="field-error"></small></div>
+        <div class="field"><label for="lPass">Parol</label>
+          <div class="pass-wrap"><input id="lPass" name="password" type="password" autocomplete="current-password"><button type="button" class="pass-toggle" data-toggle-pass aria-label="Parolni ko‘rsatish"><i class="fa-regular fa-eye"></i></button></div>
+          <small class="field-error"></small>
+        </div>
+        <button type="submit" class="btn btn-gold btn-block">Login</button>
+        <p class="switch-note">Akkaunt yo‘qmi? <button type="button" class="link-btn" data-tab="register">Register</button></p>
+      </form>
+      <p class="note">Demo: ma’lumotlar faqat shu brauzerda saqlanadi.</p>
+    </div>
+  </div>
+
+  <!-- ================= DETAIL MODAL ================= -->
+  <div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-label="Avtomobil haqida batafsil" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card detail-card">
+      <button type="button" class="modal-x" data-close aria-label="Yopish">&times;</button>
+      <div id="detailBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= BUY MODAL ================= -->
+  <div class="modal" id="buyModal" role="dialog" aria-modal="true" aria-labelledby="buyTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card buy-card">
+      <button type="button" class="modal-x" data-close aria-label="Yopish">&times;</button>
+      <h2 id="buyTitle">Buy Now</h2>
+      <p class="demo-banner"><i class="fa-solid fa-circle-info"></i> Bu demo forma. Haqiqiy sotuv amalga oshirilmaydi va hech qanday to‘lov olinmaydi.</p>
+      <form id="buyForm" class="form" novalidate>
+        <div class="field"><label for="bName">Ism-familiya</label><input id="bName" name="name" type="text" autocomplete="name"><small class="field-error"></small></div>
+        <div class="two-col">
+          <div class="field"><label for="bPhone">Telefon raqami</label><input id="bPhone" name="phone" type="tel" placeholder="+998 90 123 45 67" autocomplete="tel"><small class="field-error"></small></div>
+          <div class="field"><label for="bEmail">Email</label><input id="bEmail" name="email" type="email" autocomplete="email"><small class="field-error"></small></div>
+        </div>
+        <div class="field"><label for="bCar">Tanlangan avtomobil</label><select id="bCar" name="car"></select><small class="field-error"></small></div>
+        <div class="field"><label for="bMsg">Qo‘shimcha xabar</label><textarea id="bMsg" name="message" rows="3"></textarea><small class="field-error"></small></div>
+        <button type="submit" class="btn btn-gold btn-block">Submit</button>
+      </form>
+      <div class="success-box" id="buySuccess" hidden>
+        <i class="fa-solid fa-circle-check"></i>
+        <h3>Demo so‘rov qabul qilindi</h3>
+        <p id="buySuccessText"></p>
+        <button type="button" class="btn btn-outline" data-close>Yopish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SEARCH ================= -->
+  <div class="modal" id="searchModal" role="dialog" aria-modal="true" aria-label="Qidiruv" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card search-card">
+      <button type="button" class="modal-x" data-close aria-label="Yopish">&times;</button>
+      <label for="searchInput" class="sr-only">Qidirish</label>
+      <div class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" type="search" placeholder="Model yoki bo‘lim nomi: Phantom, Spectre, Gallery…" autocomplete="off"></div>
+      <ul class="search-results" id="searchResults"></ul>
+    </div>
+  </div>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="modal lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Rasm ko‘rinishi" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <button type="button" class="modal-x lb-close" data-close aria-label="Yopish">&times;</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Oldingi rasm"><i class="fa-solid fa-chevron-left"></i></button>
+    <figure class="lb-figure">
+      <img id="lbImg" alt="">
+      <figcaption><span id="lbCaption"></span><span id="lbCount"></span></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Keyingi rasm"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
